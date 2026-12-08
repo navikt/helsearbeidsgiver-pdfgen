@@ -85,7 +85,7 @@
 {{/each}}
 
 <p class="bold" style="margin-top: 10px">Arbeid gjenopptatt</p>
-<p class="text-thin">{{> partials/valueOrDash v=(iso_to_date arbeidGjenopptattDato) }}</p>
+<p class="text-thin">{{#if arbeidGjenopptattDato}}{{iso_to_date arbeidGjenopptattDato}}{{else}}Nei{{/if}}</p>
 
 {{#if behandlingsdager}}
 <h2 class="mb-3">Behandlingsdager</h2>

@@ -45,7 +45,7 @@
     {
       "antallDager": 1,
       "sykepengeStatus": "IKKE_RETT_TIL_SYKEPENGER",
-      "sykdomsgrad": 50,
+      "sykdomsgrad": 9,
       "beloepUtbetaltTilArbeidsgiverPerDag": 0,
       "beloepUtbetaltTilArbeidsgiver": 0
     },
