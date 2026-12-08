@@ -39,7 +39,7 @@ class SoknadTest {
         100% sykmeldt 05.05.2025 – 03.06.2025 (30 dager)
         Sykmeldingsgrad: 100% Arbeidsuke: — Faktisk arbeidsgrad: — Arbeidet i perioden: —
         Arbeid gjenopptatt
-        —
+        Nei
         Fraværsperioder
         Ingen fraværsperioder oppgitt.
         """.trimIndent().trim() shouldBe
