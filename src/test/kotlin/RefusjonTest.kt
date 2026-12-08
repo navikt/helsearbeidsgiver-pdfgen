@@ -57,7 +57,7 @@ class RefusjonTest {
         2 dager Rett til sykepenger 50${'\u00A0'}% 923 kr
         2 dager Rett til sykepenger 50${'\u00A0'}% 1 576 kr
         1 dag Rett til sykepenger 50${'\u00A0'}% 1 000 kr
-        1 dag Ikke rett til sykepenger – 0 kr
+        1 dag Ikke rett til sykepenger 9${'\u00A0'}% 0 kr
         1 dag Rett til sykepenger 50${'\u00A0'}% 0 kr
         2 dager Rett til sykepenger 100${'\u00A0'}% 1 200 kr
         Oversikten viser dager med rett til sykepenger og dager uten rett til sykepenger.
